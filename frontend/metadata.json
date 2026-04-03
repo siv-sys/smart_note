@@ -1,0 +1,5 @@
+{
+  "name": "The Intellectual Ledger",
+  "description": "A premium linguistic mastery platform for archiving and mastering complex vocabulary.",
+  "requestFramePermissions": ["microphone"]
+}
